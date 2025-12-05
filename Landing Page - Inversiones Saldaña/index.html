@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inversiones Saldaña | Maquinaria Minera</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container navbar">
+            <a href="#hero" class="logo-brand">
+                <img src="IS.png" alt="Logo Inversiones Saldaña" class="logo-img">
+                
+                <div class="logo-text">
+                    <span class="company-name">INVERSIONES SALDAÑA</span>
+                    <span class="company-tagline">MAQUINARIA PESADA PARA MINERÍA</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#catalogo">Flota</a></li>
+                    <li><a href="#sistema">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth-buttons">
+                <button class="btn btn-login">Intranet</button>
+                <button class="btn btn-register">Cotizar</button>
+            </div>
+
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>POTENCIA Y SEGURIDAD <br> <span class="highlight">EN CADA PROYECTO</span></h1>
+                <p>Especialistas en alquiler de maquinaria pesada para minería. Garantizamos operatividad, monitoreo GPS y mantenimiento certificado.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary-hero">Ver Catálogo</button>
+                    <button class="btn btn-secondary-hero">Contactar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sistema" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>GESTIÓN INTEGRAL DE FLOTA</h2>
+                    <p>Acceda a nuestra plataforma tecnológica para controlar sus operaciones en mina.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <h3>Monitoreo GPS</h3>
+                        <p>Ubicación exacta y estado operativo de la maquinaria en tiempo real.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <h3>Facturación Ágil</h3>
+                        <p>Control de horas máquina (Horómetro) y reportes de costos automáticos.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Mantenimiento</h3>
+                        <p>Historial técnico digital para asegurar la continuidad operativa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>FLOTA DISPONIBLE</h2>
+                </div>
+                <div class="catalog-grid">
+                    
+                    <article class="machine-card">
+                        <div class="machine-image" style="background-image: url('Excavadora.jpg');">
+                            <span class="status-badge available">Disponible</span>
+                        </div>
+                        <div class="machine-info">
+                            <h3>Excavadora CAT 336</h3>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-weight-hanging"></i> 36 Ton</span>
+                                <span><i class="fa-solid fa-calendar"></i> 2023</span>
+                            </div>
+                            <button class="btn btn-card">Solicitar Alquiler</button>
+                        </div>
+                    </article>
+
+                    <article class="machine-card">
+                         <div class="machine-image" style="background-image: url('Cargador.jpg');">
+                            <span class="status-badge available">Disponible</span>
+                        </div>
+                        <div class="machine-info">
+                            <h3>Cargador Frontal 966H</h3>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-cube"></i> 4.2 m³</span>
+                                <span><i class="fa-solid fa-calendar"></i> 2022</span>
+                            </div>
+                            <button class="btn btn-card">Solicitar Alquiler</button>
+                        </div>
+                    </article>
+
+                    <article class="machine-card">
+                         <div class="machine-image" style="background-image: url('Volquete.png');">
+                            <span class="status-badge maintenance">En Mantenimiento</span>
+                        </div>
+                        <div class="machine-info">
+                            <h3>Volquete Volvo FMX</h3>
+                            <div class="specs">
+                                <span><i class="fa-solid fa-truck"></i> 20 m³</span>
+                                <span><i class="fa-solid fa-calendar"></i> 2024</span>
+                            </div>
+                            <button class="btn btn-card disabled" disabled>No Disponible</button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>Inversiones Saldaña</h4>
+                <p>Compromiso y eficiencia en movimiento de tierras.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> ventas@inversionessaldana.com</p>
+                <p><i class="fa-solid fa-phone"></i> +51 987 654 321</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <a href="#">Política de Seguridad</a>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Inversiones Saldaña. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
